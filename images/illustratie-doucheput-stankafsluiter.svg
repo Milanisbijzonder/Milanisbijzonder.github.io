@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Tekening van een doucheput in doorsnede: het rooster, de emmer die in het water hangt en het waterslot dat rioollucht tegenhoudt">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7FBFE"/><stop offset="1" stop-color="#E6F2FA"/></linearGradient>
+    <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset="0.55" stop-color="#CBD5E1"/><stop offset="1" stop-color="#8E9BAE"/></linearGradient>
+    <linearGradient id="tegel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9D3DE"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#0284C7"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <rect width="800" height="600" rx="28" fill="url(#bg)"/>
+  <circle cx="400" cy="340" r="210" fill="#00A8E8" opacity="0.07"/>
+
+  <!-- grond onder de vloer -->
+  <rect x="90" y="214" width="620" height="300" rx="20" fill="#0A2342" opacity="0.05"/>
+
+  <!-- putlichaam -->
+  <path d="M312 214 V392 Q312 420 340 420 H460 Q488 420 488 392 V214 Z" fill="#0A2342" opacity="0.15" filter="url(#soft)" transform="translate(0 10)"/>
+  <path d="M312 214 V392 Q312 420 340 420 H460 Q488 420 488 392 V214 Z" fill="#EEF2F7" stroke="#8E9BAE" stroke-width="4"/>
+  <!-- afvoer naar rechts -->
+  <path d="M488 300 H700" fill="none" stroke="#8E9BAE" stroke-width="46" stroke-linecap="round"/>
+  <path d="M488 300 H700" fill="none" stroke="url(#pipe)" stroke-width="40" stroke-linecap="round"/>
+  <path d="M496 288 H696" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="7" stroke-linecap="round"/>
+  <!-- water in de put -->
+  <path d="M318 312 H482 V392 Q482 414 460 414 H340 Q318 414 318 392 Z" fill="url(#water)" opacity="0.95"/>
+  <path d="M330 322 H470" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round" stroke-dasharray="18 24"/>
+  <!-- emmer (stankafsluiter) die in het water hangt -->
+  <path d="M352 228 V354 Q352 372 370 372 H430 Q448 372 448 354 V228" fill="#FFFFFF" fill-opacity="0.35" stroke="#55657A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M358 228 V350 Q358 366 372 366 H428 Q442 366 442 350 V228" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2"/>
+  <!-- water dat door het rooster valt -->
+  <g fill="#7DD3FC">
+    <path d="M396 232 c-6 8 -6 13 0 17 c6 -4 6 -9 0 -17"/>
+    <path d="M410 262 c-5 7 -5 11 0 14 c5 -3 5 -7 0 -14"/>
+    <path d="M388 290 c-5 7 -5 11 0 14 c5 -3 5 -7 0 -14"/>
+  </g>
+
+  <!-- vloer met tegels -->
+  <rect x="90" y="196" width="620" height="22" rx="6" fill="url(#tegel)" stroke="#94A3B8" stroke-width="2"/>
+  <g stroke="#94A3B8" stroke-width="2" opacity="0.7">
+    <line x1="180" y1="198" x2="180" y2="216"/><line x1="260" y1="198" x2="260" y2="216"/>
+    <line x1="540" y1="198" x2="540" y2="216"/><line x1="620" y1="198" x2="620" y2="216"/>
+  </g>
+  <!-- rooster -->
+  <rect x="306" y="190" width="188" height="20" rx="6" fill="#8E9BAE" stroke="#55657A" stroke-width="3"/>
+  <g fill="#1E293B" opacity="0.85">
+    <rect x="322" y="196" width="22" height="8" rx="4"/><rect x="352" y="196" width="22" height="8" rx="4"/><rect x="382" y="196" width="22" height="8" rx="4"/>
+    <rect x="412" y="196" width="22" height="8" rx="4"/><rect x="442" y="196" width="22" height="8" rx="4"/>
+  </g>
+
+  <!-- rioollucht vanuit de afvoer, gestopt door het water -->
+  <g fill="none" stroke="#0369A1" stroke-width="5" stroke-linecap="round" opacity="0.55">
+    <path d="M660 314 C652 302 668 294 660 282"/>
+    <path d="M626 316 C618 304 634 296 626 284"/>
+    <path d="M592 314 C584 302 600 294 592 282"/>
+  </g>
+  <g stroke="#0369A1" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <line x1="506" y1="348" x2="532" y2="374"/><line x1="532" y1="348" x2="506" y2="374"/>
+  </g>
+
+  <!-- labels -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" fill="#0A2342" font-size="22" font-weight="700">
+    <text x="96" y="150">rooster</text>
+    <text x="96" y="268">emmer (stankafsluiter)</text>
+    <text x="96" y="470">waterslot</text>
+    <text x="574" y="256">afvoer naar het riool</text>
+    <text x="548" y="420" font-weight="600" fill="#0369A1" font-size="20">rioollucht blijft</text>
+    <text x="548" y="446" font-weight="600" fill="#0369A1" font-size="20">achter het water</text>
+  </g>
+  <g fill="none" stroke="#0A2342" stroke-width="2" stroke-dasharray="4 5" opacity="0.7">
+    <path d="M184 142 L306 190"/>
+    <path d="M330 262 L352 270"/>
+    <path d="M212 462 L330 396"/>
+  </g>
+  <path d="M700 286 l20 14 l-20 14" fill="none" stroke="#0A2342" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
