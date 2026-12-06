@@ -1,6 +1,6 @@
 {
-  "name": "Rioollucht-in-huis.nl",
-  "short_name": "Rioollucht-in-huis.nl",
+  "name": "Riool-camera-inspectie.nl",
+  "short_name": "Riool-camera-inspectie.nl",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -19,7 +19,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#0A2342",
+  "theme_color": "#0B2545",
   "background_color": "#ffffff",
   "display": "standalone"
 }

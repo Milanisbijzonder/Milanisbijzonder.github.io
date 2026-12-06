@@ -1,33 +1,5 @@
 [
  {
-  "bestandsnaam": "illustratie-sifon-waterslot.svg",
-  "beschrijving": "Tekening van een wastafelsifon in doorsnede: het water onderin de bocht is het waterslot dat rioollucht tegenhoudt",
-  "breedte": 800,
-  "hoogte": 600,
-  "kb": 4
- },
- {
-  "bestandsnaam": "illustratie-doucheput-stankafsluiter.svg",
-  "beschrijving": "Tekening van een doucheput in doorsnede: rooster, emmer als stankafsluiter en het waterslot dat rioollucht tegenhoudt",
-  "breedte": 800,
-  "hoogte": 600,
-  "kb": 5
- },
- {
-  "bestandsnaam": "monteur-inspecteert-doucheput-badkamer.webp",
-  "beschrijving": "Monteur knielt in een badkamer en schijnt met een zaklamp in een open doucheput; het rooster ligt ernaast, gereedschapskist open",
-  "breedte": 1344,
-  "hoogte": 752,
-  "kb": 59
- },
- {
-  "bestandsnaam": "doucheput-rooster-badkamer.webp",
-  "beschrijving": "Close-up van een RVS doucheputrooster in grijze badkamertegels naast de douchewand",
-  "breedte": 1344,
-  "hoogte": 752,
-  "kb": 109
- },
- {
   "bestandsnaam": "monteur-controleert-wc-afvoer-manchet.webp",
   "beschrijving": "Monteur met handschoen en zaklamp controleert de afvoerbocht en manchet achter een staand toilet",
   "breedte": 1344,
@@ -201,5 +173,26 @@
   "breedte": 800,
   "hoogte": 436,
   "kb": 68
+ },
+ {
+  "bestandsnaam": "nieuw-ontstoppingsstuk-in-border-naast-oprit.webp",
+  "beschrijving": "Nieuw ontstoppingsstuk in de border naast de oprit van een woning",
+  "breedte": 900,
+  "hoogte": 1200,
+  "kb": 314
+ },
+ {
+  "bestandsnaam": "opengebroken-rioolput-in-tuin.webp",
+  "beschrijving": "Opengebroken gemetselde rioolput en leidingen in een tuin",
+  "breedte": 900,
+  "hoogte": 1200,
+  "kb": 200
+ },
+ {
+  "bestandsnaam": "pvc-rioolleiding-met-bochten-in-sleuf.webp",
+  "beschrijving": "Nieuwe pvc-rioolleiding met bochten en verbindingen in een open sleuf",
+  "breedte": 900,
+  "hoogte": 1200,
+  "kb": 135
  }
 ]
